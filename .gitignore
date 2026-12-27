@@ -1,9 +1,10 @@
 node_modules/
 dist/
-dist-test/
-shots/
-out/
+.env
+.env.*
+!.env.example
+!.env.template
+*.log
+*.zip
 *.ehpk
-*.apk
-companion/build/
-*.keystore
+.DS_Store
