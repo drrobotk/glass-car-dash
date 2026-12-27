@@ -1,0 +1,1 @@
+{ "compilerOptions": { "target": "es2022", "module": "esnext", "moduleResolution": "bundler", "lib": ["es2022", "dom"], "strict": true, "noEmit": true, "allowImportingTsExtensions": true, "skipLibCheck": true, "types": ["node", "vite/client"], "noUnusedLocals": true, "noUnusedParameters": true }, "include": ["src", "scripts", "tests/*.ts"] }
